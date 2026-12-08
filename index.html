@@ -88,6 +88,10 @@
       .score-chip{font-weight:700;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem}
       .score-chip b{color:var(--amber)}
       .feedback{margin-top:12px;font-size:.92rem}
+      .hint-box{margin-top:12px;padding:13px 16px;border-radius:12px;background:rgba(242,169,80,.08);border:1px solid rgba(242,169,80,.45);color:#ffe3b3;font-size:.92rem}
+      .hint-box h3{margin:0 0 6px;font-size:.95rem;color:var(--amber-soft)}
+      .hint-box ul{margin:6px 0 0;padding-left:20px}
+      .retry-reminder{margin-top:10px;padding:13px 16px;border-radius:12px;background:rgba(242,169,80,.14);border:1.5px solid var(--amber);color:#ffe3b3;font-weight:700;font-size:.92rem}
       .feedback .ok{color:var(--green);font-weight:600}
       .feedback .bad{color:#ffb3ab}
       .feedback ul{margin:6px 0 0;padding-left:20px}
@@ -244,7 +248,7 @@
         </div>
         <div class="de-bai">
           <p class="db-title">Đề bài</p>
-          <p>Điền từ hoặc số còn thiếu vào 8 chỗ trống [1]–[8] trong 2 đoạn văn dưới đây. Mỗi chỗ trống có một đáp án đúng theo bài giảng.</p>
+          <p>Hãy điền từ hoặc số còn thiếu vào 8 chỗ trống [1]–[8] trong 2 đoạn văn dưới đây. Mỗi chỗ trống có một đáp án đúng theo bài giảng.</p>
         </div>
         <div class="act-body">
           <div class="passage">
@@ -296,7 +300,7 @@
         </div>
         <div class="de-bai">
           <p class="db-title">Đề bài</p>
-          <p>Nối mỗi ý ở Cột A với đúng một ý ở Cột B. Mỗi phần có 8 ý ở Cột B nhưng 6 ý được dùng đến — 2 ý còn lại là “bẫy”, đều là nội dung thật trong bài giảng nhưng thuộc đối tượng khác. Nối xong cả hai phần rồi bấm “Kiểm tra HĐ5” để chấm toàn bộ 12 cặp một lần — không chấm đúng/sai ngay lúc nối. Sau lần chấm đầu được “Làm lại” 1 lần; chấm lần 2 đúng hết thì HĐ5 được đánh dấu “Hoàn thành”.</p>
+          <p>Hãy nối mỗi ý ở Cột A với đúng một ý ở Cột B. Mỗi phần có 8 ý ở Cột B nhưng 6 ý được dùng đến — 2 ý còn lại là “bẫy”, đều là nội dung thật trong bài giảng nhưng thuộc đối tượng khác. Nối xong cả hai phần rồi bấm “Kiểm tra HĐ5” để chấm toàn bộ 12 cặp một lần — không chấm đúng/sai ngay lúc nối. Sau lần chấm đầu được “Làm lại” 1 lần; chấm lần 2 đúng hết thì HĐ5 được đánh dấu “Hoàn thành”.</p>
         </div>
         <div class="act-body">
           <div class="match-part" id="partA">
@@ -322,7 +326,6 @@
             <span>
               <button class="btn small" id="btn-check5" type="button">Kiểm tra HĐ5</button>
               <button class="btn small ghost" id="btn-reset5" type="button">Làm lại</button>
-              <button class="btn small ghost" id="btn-restart5" type="button" style="display:none">Bắt đầu lại từ đầu</button>
             </span>
           </div>
           <div class="feedback" id="fb5" aria-live="polite"></div>
@@ -343,7 +346,7 @@
         </div>
         <div class="de-bai">
           <p class="db-title">Đề bài</p>
-          <p>Viết phương án (3–5 câu cho mỗi tình huống) thay vì chọn phương án có sẵn. Tình huống đều là giả định, không phải ca bệnh thật.</p>
+          <p>Hãy viết phương án (3–5 câu cho mỗi tình huống) thay vì chọn phương án có sẵn. Tình huống đều là giả định, không phải ca bệnh thật.</p>
         </div>
         <div class="act-body">
 
@@ -356,7 +359,7 @@
               <span class="warn">Hãy viết phương án của bạn trước khi xem đáp án mẫu.</span>
             </div>
             <div class="sample">
-              <h4>Đáp án mẫu (mục 5.3.8)</h4>
+              <h4>Đáp án mẫu</h4>
               <p>Ngăn chặn sự chuyển hóa của methanol bằng ethanol hay 4-methyl pyrazol để có sự cạnh tranh enzym chuyển hóa alcol (ADH), giúp đào thải nhanh methanol trước khi nó biến đổi thành aldehyd formic. Rửa dạ dày bằng NaHCO<sub>3</sub>, không quá 2 giờ sau khi ngộ độc qua đường tiêu hóa; điều trị nhiễm acid chuyển hóa bằng NaHCO<sub>3</sub>. Tăng thải trừ methanol bằng acid folic (tiêm IV 1 mg/kg) để thúc đẩy biến đổi acid formic thành CO<sub>2</sub>, hay thẩm phân máu; điều trị triệu chứng bằng thở oxy, thuốc tăng cường hô hấp hay trợ tim. Chống chỉ định gây nôn bằng Ipecca.</p>
             </div>
             <div class="self-score">
@@ -388,7 +391,7 @@
               <span class="warn">Hãy viết phương án của bạn trước khi xem đáp án mẫu.</span>
             </div>
             <div class="sample">
-              <h4>Đáp án mẫu (mục 5.1.2, 5.1.6.1, 5.1.7)</h4>
+              <h4>Đáp án mẫu</h4>
               <p>Đưa nạn nhân ra khỏi môi trường nhiễm độc; làm hô hấp nhân tạo, cho thở oxygen 100% hay hỗn hợp carbogen; tiêm thuốc trợ tim (cafein, camphor, niketamid); nếu có trụy tim mạch thì tiêm thẳng ouabain vào tim; điều trị các triệu chứng như hôn mê, hạ huyết áp, co giật nếu có. Bộ KIT antidote của cyanid gồm amyl nitrit (hít từ ống chứa 0,3 mL/5 phút), natri nitrit (tiêm IV dung dịch 3% 300 mg/10 ml, tốc độ 2,5–5 ml/phút) và natri thiosulfat (tiêm IV 50 ml dung dịch 25% = 12,5 g). Phải xử trí nhanh vì HCN là chất độc có tác dụng nhanh nhất trong các chất độc, ngộ độc cấp có thể gây chết sau 1–2 phút.</p>
             </div>
             <div class="self-score">
@@ -429,16 +432,22 @@
           document.getElementById('act4').scrollIntoView({behavior:'smooth', block:'start'});
         });
 
+        var REMINDER_TEXT = "Bạn chỉ còn 1 lần làm lại. Hãy đọc kỹ lý thuyết trước khi làm lần 2 — chỉ khi làm đúng bạn mới hoàn thành nhiệm vụ Post-test của mình, vì vậy hãy tập trung làm bài.";
+        function hintBoxHTML(hints){
+          var items = hints.map(function(h){ return '<li>' + h + '</li>'; }).join('');
+          return '<div class="hint-box"><h3>Gợi ý ôn tập</h3><ul>' + items + '</ul></div><div class="retry-reminder">' + REMINDER_TEXT + '</div>';
+        }
+
         /* ============ HĐ4 ============ */
         var BLANKS = [
-          { ok:['50ppm','0.05mg/l'],            hint:'Xem lại mục 5.1.4 — nồng độ hơi HCN gây ngộ độc cấp qua đường hô hấp.' },
-          { ok:['150ppm','0.15mg/l'],           hint:'Xem lại mục 5.1.4 — nồng độ hơi HCN lớn hơn mức này có thể gây tử vong.' },
-          { ok:['300ppm','0.3mg/l'],            hint:'Xem lại mục 5.1.4 — nồng độ hơi HCN gây tử vong ngay.' },
-          { ok:['4.7ppm','5mg/m3'],             hint:'Xem lại mục 5.1.4 — giới hạn cho phép của HCN trong không khí nơi làm việc (theo ACGIH).' },
-          { ok:['6-10ml/kg'],                   hint:'Xem lại mục 5.2.5 — liều có thể gây chết của ethanol ở người lớn (cồn tuyệt đối, theo thể trọng).' },
-          { ok:['4ml/kg'],                      hint:'Xem lại mục 5.2.5 — liều có thể gây chết của ethanol ở trẻ em (theo thể trọng).' },
-          { ok:['50mg/dl'],                     hint:'Xem lại mục 5.3.5 — liều độc của methanol tính theo nồng độ trong máu.' },
-          { ok:['75ml'],                        hint:'Xem lại mục 5.3.5 — liều tử vong trung bình của methanol đối với người lớn.' }
+          { ok:['50ppm','0.05mg/l'],            ans:'50 ppm',       hint:'Ôn lại nồng độ hơi HCN gây ngộ độc cấp qua đường hô hấp.' },
+          { ok:['150ppm','0.15mg/l'],           ans:'150 ppm',      hint:'Ôn lại nồng độ hơi HCN lớn hơn mức này có thể gây tử vong.' },
+          { ok:['300ppm','0.3mg/l'],            ans:'300 ppm',      hint:'Ôn lại nồng độ hơi HCN gây tử vong ngay.' },
+          { ok:['4.7ppm','5mg/m3'],             ans:'4,7 ppm',      hint:'Ôn lại giới hạn cho phép của HCN trong không khí nơi làm việc (theo ACGIH).' },
+          { ok:['6-10ml/kg'],                   ans:'6–10 ml/kg',   hint:'Ôn lại liều có thể gây chết của ethanol ở người lớn theo kg thể trọng.' },
+          { ok:['4ml/kg'],                      ans:'4 ml/kg',      hint:'Ôn lại liều có thể gây chết của ethanol ở trẻ em theo kg thể trọng.' },
+          { ok:['50mg/dl'],                     ans:'50 mg/dL',     hint:'Ôn lại liều độc của methanol theo nồng độ trong máu.' },
+          { ok:['75ml'],                        ans:'75 ml',        hint:'Ôn lại liều tử vong trung bình của methanol đối với người lớn.' }
         ];
         function norm(s){
           return (s||'').toLowerCase()
@@ -450,17 +459,22 @@
         }
         var inputs4 = Array.prototype.slice.call(document.querySelectorAll('input.blank'));
         var attempts4 = [0,0,0,0,0,0,0,0];
+        var attempts4Global = 0;
+        var retryUsed4 = false;
         var score4 = 0;
 
         function renderScore4(){
           document.getElementById('score4').textContent = score4 + '/8';
         }
         document.getElementById('btn-check4').addEventListener('click', function(){
+          if(score4 === 8 || attempts4Global >= 2) return;
           var wrong = [];
+          var evaluated = 0;
           inputs4.forEach(function(inp, i){
             if(inp.disabled) return;
             var v = norm(inp.value);
             if(v === ''){ inp.classList.remove('right','wrong'); return; }
+            evaluated++;
             attempts4[i]++;
             if(BLANKS[i].ok.indexOf(v) !== -1){
               inp.classList.add('right'); inp.classList.remove('wrong');
@@ -470,6 +484,8 @@
               wrong.push(i);
             }
           });
+          if(evaluated === 0) return;
+          attempts4Global++;
           renderScore4();
           var fb = document.getElementById('fb4');
           if(wrong.length === 0 && score4 === 8){
@@ -477,24 +493,35 @@
             document.getElementById('done4').classList.add('show');
           } else if(wrong.length === 0){
             fb.innerHTML = '<span class="ok">Các chỗ đã điền đều đúng. Hãy điền nốt các chỗ còn trống rồi kiểm tra lại.</span>';
+          } else if(attempts4Global === 1){
+            fb.innerHTML = '<span class="bad">Một số chỗ chưa đúng — đúng ' + score4 + '/8 chỗ.</span>' + hintBoxHTML(wrong.map(function(i){ return 'Chỗ [' + (i+1) + ']: ' + BLANKS[i].hint; }));
           } else {
-            var html = '<span class="bad">Một số chỗ chưa đúng — nhập lại rồi bấm “Kiểm tra đáp án”:</span><ul>';
-            wrong.forEach(function(i){
-              html += '<li>Chỗ [' + (i+1) + '] (đã thử ' + attempts4[i] + ' lần): ' + BLANKS[i].hint + '</li>';
+            var html = '<span class="bad">Đúng ' + score4 + '/8 chỗ — chưa hoàn thành.</span> Đáp án đúng của các chỗ chưa đúng:<ul>';
+            inputs4.forEach(function(inp, i){
+              if(!inp.disabled){
+                html += '<li>Chỗ [' + (i+1) + ']: <b>' + BLANKS[i].ans + '</b> — ' + BLANKS[i].hint + '</li>';
+              }
             });
-            html += '</ul>';
+            html += '</ul><p>Đọc kỹ lại lý thuyết rồi ôn lại các số liệu trên.</p>';
             fb.innerHTML = html;
+            document.getElementById('btn-check4').disabled = true;
+            document.getElementById('btn-reset4').disabled = true;
           }
         });
         inputs4.forEach(function(inp){
           inp.addEventListener('input', function(){ inp.classList.remove('wrong'); });
         });
         document.getElementById('btn-reset4').addEventListener('click', function(){
-          inputs4.forEach(function(inp){ inp.value=''; inp.disabled=false; inp.classList.remove('right','wrong'); });
-          attempts4 = [0,0,0,0,0,0,0,0];
-          score4 = 0; renderScore4();
+          if(attempts4Global === 0){
+            inputs4.forEach(function(inp){ inp.value=''; inp.classList.remove('wrong'); });
+            document.getElementById('fb4').innerHTML = '';
+            return;
+          }
+          if(attempts4Global !== 1 || retryUsed4 || score4 === 8) return;
+          retryUsed4 = true;
+          inputs4.forEach(function(inp){ if(!inp.disabled){ inp.value=''; inp.classList.remove('wrong'); } });
           document.getElementById('fb4').innerHTML = '';
-          document.getElementById('done4').classList.remove('show');
+          document.getElementById('btn-reset4').disabled = true;
         });
 
         /* ============ HĐ5 ============
@@ -503,11 +530,18 @@
            chấm toàn bộ 12 cặp một lần. Sau lần chấm đầu được "Làm lại"
            ĐÚNG 1 lần (mọi cặp về trạng thái chưa nối). Chấm lần 2 đúng hết
            thì "Hoàn thành"; lần 2 vẫn sai thì hiện đáp án đúng + giải thích
-           + nguồn mục, rồi cho bắt đầu lại từ đầu. */
+           và hoạt động kết thúc tại đây, không cho làm lại từ đầu. */
         var PARTS = {
           partA: {
             title: 'Phần A',
-            srcHint: 'mục 5.1.3, 5.2.3, 5.2.4 và 5.3.4',
+            hints: [
+              'Ôn lại cơ chế gây độc của hydrogen cyanid.',
+              'Ôn lại cơ chế gây độc của acid formic.',
+              'Ôn lại cơ chế gây độc của ethanol.',
+              'Ôn lại cơ chế gây độc của aldehyd formic.',
+              'Ôn lại cơ chế gây độc của acetaldehyd.',
+              'Ôn lại vai trò của thiocyanat trong chuyển hóa cyanid.'
+            ],
             aItems: [
               'Hydrogen cyanid (HCN)',
               'Acid formic',
@@ -523,14 +557,21 @@
               { key:'d', text:'Liên kết với nhóm –NH₂ của protein, ức chế hoạt tính enzym', match:3 },
               { key:'e', text:'Biến đổi thành acetat dưới tác dụng của enzym ALDH tại gan', match:4 },
               { key:'f', text:'Sản phẩm ít độc của cyanid, đào thải dễ dàng qua nước tiểu', match:5 },
-              { key:'g', text:'Oxy hóa hemoglobin thành methemoglobin (MetHb)', match:-1, trapHint:'Ý này là cơ chế giải độc của amyl nitrit và natri nitrit (mục 5.1.7.2), không phải cơ chế gây độc.' },
-              { key:'h', text:'Tạo phức màu đỏ, đo độ hấp thu ở 580 nm', match:-1, trapHint:'Ý này là bước định lượng cyanid bằng phương pháp đo quang (mục 5.1.8), không phải cơ chế gây độc.' }
+              { key:'g', text:'Oxy hóa hemoglobin thành methemoglobin (MetHb)', match:-1, trapHint:'Ý này là cơ chế giải độc của amyl nitrit và natri nitrit, không phải cơ chế gây độc.' },
+              { key:'h', text:'Tạo phức màu đỏ, đo độ hấp thu ở 580 nm', match:-1, trapHint:'Ý này là bước định lượng cyanid bằng phương pháp đo quang, không phải cơ chế gây độc.' }
             ],
-            wrongHint:'Chưa đúng cặp. Hãy nhớ lại cơ chế gây độc riêng của từng chất trong mục 5.1, 5.2 và 5.3 rồi nối lại.'
+            wrongHint:'Chưa đúng cặp. Hãy nhớ lại cơ chế gây độc riêng của từng chất rồi nối lại.'
           },
           partB: {
             title: 'Phần B',
-            srcHint: 'mục 5.1.7.2 và 5.3.8',
+            hints: [
+              'Ôn lại liều dùng và cách sử dụng của amyl nitrit.',
+              'Ôn lại liều dùng và cách sử dụng của natri nitrit.',
+              'Ôn lại liều dùng và cách sử dụng của natri thiosulfat.',
+              'Ôn lại liều dùng và cách sử dụng của hydroxycobalamin (vitamin B12α).',
+              'Ôn lại liều dùng và cách sử dụng của acid folic.',
+              'Ôn lại liều dùng và cách sử dụng của 4-dimethylaminophenol (4-DMAP).'
+            ],
             aItems: [
               'Amyl nitrit',
               'Natri nitrit',
@@ -546,10 +587,10 @@
               { key:'d', text:'Tiêm truyền IV 5 g (dạng cyanokit)', match:3 },
               { key:'e', text:'Tiêm IV 1 mg/kg', match:4 },
               { key:'f', text:'Gây MetHb nhanh hơn nitrit, tác dụng phụ gây huyết tán', match:5 },
-              { key:'g', text:'Cho uống than hoạt, gây nôn, rửa dạ dày càng sớm càng tốt', match:-1, trapHint:'Ý này là điều trị không chuyên biệt ngộ độc cyanid qua đường tiêu hóa (mục 5.1.7.1), không phải liều dùng của thuốc giải độc.' },
-              { key:'h', text:'Tiêm thẳng ouabain vào tim khi có trụy tim mạch', match:-1, trapHint:'Ý này là biện pháp trợ tim trong ngộ độc cyanid qua đường hô hấp (mục 5.1.7.1), không phải liều dùng của thuốc giải độc.' }
+              { key:'g', text:'Cho uống than hoạt, gây nôn, rửa dạ dày càng sớm càng tốt', match:-1, trapHint:'Ý này là điều trị không chuyên biệt ngộ độc cyanid qua đường tiêu hóa, không phải liều dùng của thuốc giải độc.' },
+              { key:'h', text:'Tiêm thẳng ouabain vào tim khi có trụy tim mạch', match:-1, trapHint:'Ý này là biện pháp trợ tim trong ngộ độc cyanid qua đường hô hấp, không phải liều dùng của thuốc giải độc.' }
             ],
-            wrongHint:'Chưa đúng cặp. Mỗi thuốc giải độc có đúng một liều dùng và cách sử dụng riêng — xem lại mục 5.1.7.2 và 5.3.8 rồi nối lại.'
+            wrongHint:'Chưa đúng cặp. Mỗi thuốc giải độc có đúng một liều dùng và cách sử dụng riêng — hãy ôn lại rồi nối lại.'
           }
         };
         var HD5 = { attempts: 0, checked: false, done: false };
@@ -723,7 +764,6 @@
           var fb = document.getElementById('fb5');
           var checkBtn = document.getElementById('btn-check5');
           var resetBtn = document.getElementById('btn-reset5');
-          var restartBtn = document.getElementById('btn-restart5');
           checkBtn.disabled = true;
           if (correct === 12) {
             HD5.done = true;
@@ -731,19 +771,27 @@
             document.getElementById('done5').classList.add('show');
             resetBtn.disabled = true;
           } else if (HD5.attempts === 1) {
-            fb.innerHTML = '<span class="bad">Chưa đúng hết — đúng ' + correct + '/12 cặp' + (unpaired ? ' (còn ' + unpaired + ' ý chưa nối)' : '') + '.</span> Các cặp viền đỏ chưa đúng (cặp viền xanh đã đúng và giữ nguyên). Đọc lại kiến thức (' + PARTS.partA.srcHint + '; ' + PARTS.partB.srcHint + ') rồi bấm “Làm lại” để nối lại từ đầu — HĐ5 chỉ được làm lại 1 lần.';
+            var wrongHints = [];
+            ['partA', 'partB'].forEach(function(partId){
+              var part = PARTS[partId];
+              part.aItems.forEach(function(text, aIdx){
+                var madeKey = part._pairs[aIdx];
+                var right = correctBText(part, aIdx);
+                if(!(madeKey && right && madeKey === right.key)) wrongHints.push(part.title + ' — ý ' + (aIdx + 1) + ' “' + text + '”: ' + part.hints[aIdx]);
+              });
+            });
+            fb.innerHTML = '<span class="bad">Chưa đúng hết — đúng ' + correct + '/12 cặp' + (unpaired ? ' (còn ' + unpaired + ' ý chưa nối)' : '') + '.</span> Các cặp viền đỏ chưa đúng (cặp viền xanh đã đúng và giữ nguyên).' + hintBoxHTML(wrongHints);
           } else {
-            /* Lần 2 vẫn sai: hiện đáp án đúng + giải thích + nguồn mục. */
+            /* Lần 2 vẫn sai: hiện đáp án đúng + giải thích. */
             var html = '<span class="bad">Đúng ' + correct + '/12 cặp — chưa hoàn thành.</span> Đáp án đúng của các cặp chưa đúng:<ul>';
             reveal.forEach(function(r){
               var trapNote = (r.madeItem && r.madeItem.match === -1) ? ' ' + r.madeItem.trapHint : '';
               var rightTxt = r.right ? ('<b>' + r.right.key + '. ' + r.right.text + '</b>') : '';
-              html += '<li>' + r.part.title + ' — ý ' + (r.aIdx + 1) + ' “' + r.aText + '” → đáp án đúng: ' + rightTxt + ' (' + r.part.srcHint + ').' + trapNote + '</li>';
+              html += '<li>' + r.part.title + ' — ý ' + (r.aIdx + 1) + ' “' + r.aText + '” → đáp án đúng: ' + rightTxt + '.' + trapNote + '</li>';
             });
-            html += '</ul><p>Đọc lại kiến thức rồi bấm “Bắt đầu lại từ đầu” để làm lại HĐ5 từ đầu.</p>';
+            html += '</ul><p>Đọc lại kiến thức rồi ôn lại các cặp trên.</p>';
             fb.innerHTML = html;
             resetBtn.disabled = true;
-            restartBtn.style.display = '';
           }
         });
 
@@ -759,42 +807,67 @@
           document.getElementById('btn-check5').disabled = false;
         });
 
-        /* Sau lần 2 vẫn sai: bắt đầu lại từ đầu (đặt lại số lần chấm). */
-        document.getElementById('btn-restart5').addEventListener('click', function(){
-          HD5.attempts = 0;
-          HD5.checked = false;
-          HD5.done = false;
-          score5 = 0; renderScore5();
-          document.getElementById('fb5').innerHTML = '';
-          document.getElementById('done5').classList.remove('show');
-          buildPart('partA');
-          buildPart('partB');
-          document.getElementById('btn-check5').disabled = false;
-          document.getElementById('btn-reset5').disabled = false;
-          document.getElementById('btn-restart5').style.display = 'none';
-        });
-
         buildPart('partA');
         buildPart('partB');
 
-        /* ============ HĐ6 ============ */
+        /* ============ HĐ6 ============
+           Mô hình 2 lần nộp: lần 1 hiện gợi ý ôn tập + danh sách tự kiểm tra
+           (không hiện đáp án mẫu); lần 2 mới hiện đáp án mẫu + tự chấm.
+           Mỗi tình huống chỉ được nộp lại đúng 1 lần. */
+        var HD6_HINTS = [
+          'Ôn lại cách ngăn methanol biến thành aldehyd formic và acid formic, cách rửa dạ dày, cách điều trị nhiễm acid chuyển hóa và cách tăng thải trừ methanol.',
+          'Ôn lại trình tự cấp cứu ngộ độc HCN qua đường hô hấp và bộ KIT antidote của cyanid: thuốc, liều dùng và cách dùng.'
+        ];
+        var HD6_CHECKS = [
+          [
+            'Đã nêu thuốc ngăn methanol biến thành aldehyd formic và acid formic, cùng cách thuốc đó cạnh tranh enzym ADH chưa?',
+            'Đã nêu dung dịch rửa dạ dày và thời gian tối đa sau khi ngộ độc chưa?',
+            'Đã nêu cách điều trị nhiễm acid chuyển hóa và cách tăng thải trừ methanol chưa?',
+            'Đã nêu biện pháp chống chỉ định chưa?'
+          ],
+          [
+            'Đã nêu bước xử trí đầu tiên và biện pháp hô hấp chưa?',
+            'Đã nêu thuốc trợ tim và trường hợp dùng ouabain chưa?',
+            'Đã nêu đủ ba thuốc trong bộ KIT antidote của cyanid, kèm liều dùng và cách dùng của từng thuốc chưa?',
+            'Đã giải thích vì sao phải xử trí nhanh chưa?'
+          ]
+        ];
         document.querySelectorAll('.case').forEach(function(caseEl){
+          var caseIdx = parseInt(caseEl.dataset.case, 10);
           var btn = caseEl.querySelector('.btn-sample');
           var warn = caseEl.querySelector('.warn');
           var ta = caseEl.querySelector('textarea.answer');
           var sample = caseEl.querySelector('.sample');
           var selfScore = caseEl.querySelector('.self-score');
           var sumEl = caseEl.querySelector('.ss-sum');
+          caseEl._attempts6 = 0;
+          btn.textContent = 'Nộp phương án (lần 1)';
+          var hintBox = document.createElement('div');
+          hintBox.className = 'hint6';
+          var checkBox = document.createElement('div');
+          checkBox.className = 'check6';
+          caseEl.insertBefore(checkBox, sample);
+          caseEl.insertBefore(hintBox, checkBox);
           btn.addEventListener('click', function(){
+            if(caseEl._attempts6 >= 2) return;
             if(ta.value.trim().length < 10){
               warn.classList.add('show');
               ta.focus();
               return;
             }
             warn.classList.remove('show');
-            sample.classList.add('show');
-            selfScore.classList.add('show');
-            btn.textContent = 'Đáp án mẫu và tự chấm';
+            caseEl._attempts6++;
+            if(caseEl._attempts6 === 1){
+              hintBox.innerHTML = hintBoxHTML([HD6_HINTS[caseIdx]]);
+              var items = HD6_CHECKS[caseIdx].map(function(c){ return '<li>' + c + '</li>'; }).join('');
+              checkBox.innerHTML = '<div class="hint-box"><h3>Tự kiểm tra trước lần 2</h3><p style="margin:0 0 4px">Đọc lại phương án của bạn và đối chiếu từng ý dưới đây, rồi sửa phương án và nộp lại lần 2:</p><ul>' + items + '</ul></div>';
+              btn.textContent = 'Nộp lại lần 2 và xem đáp án mẫu';
+            } else {
+              sample.classList.add('show');
+              selfScore.classList.add('show');
+              btn.textContent = 'Đã xem đáp án mẫu';
+              btn.disabled = true;
+            }
           });
           function recalc(){
             var total = 0;
@@ -820,8 +893,14 @@
             caseEl.querySelector('.sample').classList.remove('show');
             caseEl.querySelector('.self-score').classList.remove('show');
             caseEl.querySelector('.warn').classList.remove('show');
+            var hintBox = caseEl.querySelector('.hint6');
+            if(hintBox) hintBox.innerHTML = '';
+            var checkBox = caseEl.querySelector('.check6');
+            if(checkBox) checkBox.innerHTML = '';
             var btn = caseEl.querySelector('.btn-sample');
-            btn.textContent = 'Xem đáp án mẫu và tự chấm';
+            btn.textContent = 'Nộp phương án (lần 1)';
+            btn.disabled = false;
+            caseEl._attempts6 = 0;
             caseEl.querySelectorAll('.ss-in').forEach(function(inp){ inp.value = 0; });
             caseEl.querySelector('.ss-sum').textContent = '0/10';
           });
